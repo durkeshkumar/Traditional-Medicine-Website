@@ -1,0 +1,452 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --------------Nav Bar------------------- */
+
+.nav {
+    background-color: #6BB33F;
+}
+
+.navBrand {
+    margin-left: -650px;
+    background: linear-gradient(45deg, #ff4500, #ff6347, #ffd700, #ff8c00);
+    background-clip: text;
+    color: transparent;
+}
+
+.navBar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    padding: 15px;
+    margin-left: 600px;
+}
+
+.navLink {
+    margin-left: 300px;
+}
+
+.navLink a {
+    text-decoration: none;
+    color: white;
+    margin-right: 40px;
+    font-size: 20px;
+    transition: color 0.5s ease;
+}
+
+.navLink a:hover {
+    color: rgb(61, 59, 59);
+}
+
+.navIcon {
+    display: flex;
+    gap: 40px;
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+    .navBar {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 15px 20px;
+    }
+
+    .navLink a {
+        font-size: 18px;
+        margin-right: 20px;
+    }
+
+    .navIcon {
+        gap: 15px;
+    }
+}
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+    .navBar {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .navBrand {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .navLink {
+        margin: 0;
+    }
+
+    .navLink a {
+        display: block;
+        margin: 8px 0;
+        font-size: 16px;
+    }
+
+    .navIcon {
+        gap: 10px;
+    }
+}
+
+/* ----------------handImag---------------- */
+
+.handImg {
+    position: relative;
+
+}
+
+.handImg h1 {
+    position: absolute;
+    left: 80px;
+    top: 150px;
+    font-size: 50px;
+    color: white;
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+    .handImg h1 {
+        left: 40px;
+        top: 120px;
+        font-size: 35px;
+    }
+}
+
+
+@media (max-width: 767px) {
+    .handImg h1 {
+        left: 20px;
+        top: 80px;
+        font-size: 22px;
+    }
+}
+
+/* ---------------Sidebar----------------------- */
+.form-container {
+    width: 250px;
+    height: 1680px;
+    padding: 20px;
+    background-color: #6bb33f;
+}
+
+h4 {
+    margin: 15px 0 5px 0;
+    color: #4b1d1d;
+    font-size: 35px;
+}
+
+.clear-btn {
+    float: right;
+    font-size: 14px;
+    cursor: pointer;
+    color: #4b1d1d;
+    font-weight: bold;
+    background: none;
+    border: none;
+    text-decoration: underline;
+}
+
+.checkbox-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 8px 0;
+    cursor: pointer;
+    font-size: 25px;
+}
+
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+button[type="submit"] {
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0 auto;
+
+}
+
+button[type="submit"]:hover {
+    background-color: #222;
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+    .form-container {
+        width: 70%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    h4 {
+        font-size: 28px;
+    }
+
+    label {
+        font-size: 20px;
+    }
+
+    button[type="submit"] {
+        font-size: 16px;
+        padding: 8px 16px;
+    }
+}
+
+
+@media (max-width: 767px) {
+    .form-container {
+        width: 90%;
+        height: auto;
+        margin: 0 auto;
+        padding: 15px;
+    }
+
+    h4 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    label {
+        font-size: 18px;
+    }
+
+    button[type="submit"] {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+
+/* ---------------------- */
+
+.flex {
+    display: flex;
+}
+
+.title {
+    text-align: center;
+    margin-left: 190px;
+    font-size: 20px;
+}
+
+.acidityBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 200px;
+    margin-top: 50px;
+    text-align: center;
+    /* gap: 20px; */
+    border: 1px solid black;
+    padding: 20px;
+}
+
+.acidityBox img {
+    transition: transform 0.4s ease;
+}
+
+.acidityBox img:hover {
+    transform: scale(1.1);
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+    .title {
+        margin-left: 0;
+        font-size: 18px;
+    }
+
+    .acidityBox {
+        margin-left: auto;
+        margin-right: auto;
+        width: 80%;
+        flex-wrap: wrap;
+    }
+}
+
+
+@media (max-width: 767px) {
+    .title {
+        margin-left: 0;
+        font-size: 16px;
+    }
+
+    .acidityBox {
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 20px;
+        width: 95%;
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .acidityBox img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+
+/* -------------------Footer---------------------------- */
+
+.footerFlex {
+    background-color: rgba(22, 50, 22, 0.954);
+    color: white;
+    height: 270px;
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    padding: 20px;
+}
+
+.footerFlex h3 {
+    font-size: 25px;
+
+}
+
+.footerFlex p {
+    font-size: 20px;
+    line-height: 2rem;
+
+}
+
+
+.footflex {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+}
+
+.social {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+    .footerFlex {
+        gap: 80px;
+        padding: 30px 15px;
+    }
+
+    .footerFlex h3 {
+        font-size: 22px;
+    }
+
+    .footerFlex p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 767px) {
+    .footerFlex {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .footerFlex h3 {
+        font-size: 20px;
+    }
+
+    .footerFlex p {
+        font-size: 15px;
+        line-height: 1.5rem;
+    }
+
+    .social {
+        gap: 15px;
+    }
+}
+
+/* ----------------pagination---------------- */
+/* Sticky wrapper */
+.sticky-pagination-wrapper {
+    position: sticky;
+    bottom: 0;
+    width: 10%;
+    /* background: rgba(255, 255, 255, 0.8); */
+    z-index: 1000;
+    margin-left: 700px;
+}
+
+/* Container to center pagination */
+.gap {
+    display: flex;
+    justify-content: center;
+
+    padding: 10px 0;
+}
+
+/* Pagination list */
+#pn ul.pagination {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* On hover over wrapper, show pagination */
+.sticky-pagination-wrapper:hover #pn ul.pagination {
+    opacity: 1;
+}
+
+
+
+/* Pagination button styling */
+#pn ul li a {
+    color: white;
+    background-color: rgb(47, 47, 47);
+    font-size: 14px;
+    padding: 10px 15px;
+    border-radius: 10px 0px 0px 10px;
+    text-decoration: none;
+
+}
+
+ul {
+    display: flex;
+    gap: 1px;
+    list-style: none;
+
+}
+
+/* ul a {
+        text-decoration: none;
+    } */
+
+#pn ul li #right {
+    color: white;
+    background-color: rgb(47, 47, 47);
+    font-size: 14px;
+    padding: 10px 15px;
+    border-radius: 0px 10px 10px 0px;
+    list-style: none;
+
+
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+    #pn ul li a {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    #pn ul li a {
+        font-size: 15px;
+        padding: 7px 14px;
+    }
+}
